@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wenusy.github.io/sitemap.xml
