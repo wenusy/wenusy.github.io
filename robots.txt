@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://wenusy.github.io/sitemap.xml
+Sitemap: https://ayboslugu.com/sitemap.xml
