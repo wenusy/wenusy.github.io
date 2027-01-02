@@ -164,3 +164,13 @@ nav.links{min-width:0}nav.links a{flex:none}
 .mline{display:flex;align-items:center;gap:12px;color:var(--t2);font-size:15px}.mline img{border-radius:50%}
 .faq details{border-top:1px solid var(--line);padding:14px 0}.faq summary{cursor:pointer;font-weight:600;font-size:17px;min-height:28px}.faq p{margin-top:8px;color:var(--t2)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+footer .cols{grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,1fr))}
+@media (max-width:900px){footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}footer .cols>div:first-child{grid-column:1/-1}}
+@media (max-width:420px){footer .cols{grid-template-columns:minmax(0,1fr)}}
+.appnote.ig{margin-top:10px;background:rgba(200,160,255,.07);border-color:rgba(200,160,255,.28)}.appnote.ig b{color:#d4b8ff}
+tr.long td{background:rgba(217,139,147,.06)}
+.mnav{display:flex;justify-content:space-between;gap:12px;margin:22px 0 0;flex-wrap:wrap}
+.mnav a{font-size:15px;padding:9px 15px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--t2)}
+.mnav a:hover{color:var(--t1);background:var(--card)}
+.prose ul{margin:8px 0 0 20px;color:var(--t2);font-size:16.5px}.prose li{margin:5px 0}
+.stat{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.stat div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px;min-width:120px}.stat b{display:block;font-size:24px}.stat span{color:var(--t2);font-size:13.5px}

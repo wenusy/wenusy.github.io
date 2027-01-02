@@ -59,7 +59,7 @@
       $('cd').textContent = clock(cur.end - now);
       $('when').textContent = span(cur, now) + ' · Ay sonra ' + AB.SIGN_DAT[cur.nextSign] + ' geçiyor';
       $('bar').style.width = Math.min(100, (now - cur.start) / (cur.end - cur.start) * 100) + '%';
-      $('tip').textContent = 'Yeni bir işe başlamayı, imzayı ve önemli alışverişi ' + hm(cur.end) + '\'dan sonraya bırak.';
+      $('tip').textContent = 'Yeni bir işe başlamayı, imzayı ve önemli alışverişi boşluk bitene kadar ertele (bitiş: saat ' + hm(cur.end) + ').';
     } else {
       $('st').textContent = 'Şu an Ay boşluğu yok';
       $('cdl').textContent = nx ? 'Sıradaki boşluğa' : '';
